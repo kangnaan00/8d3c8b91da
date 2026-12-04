@@ -3,93 +3,83 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>착한구두_동탄</title>
+<title>착한구두 동탄</title>
 <style>
-  body {
-    font-family: -apple-system, 'Apple SD Gothic Neo', sans-serif;
-    background: #fff;
-    padding: 20px 20px 40px;
-    color: #111;
-    max-width: 480px;
-    margin: 0 auto;
-  }
-  h1 { font-size: 20px; font-weight: 800; margin-bottom: 20px; }
-  .item {
-    border-bottom: 1px solid #eee;
-    padding: 18px 0;
-  }
-  a.id {
-    font-size: 18px;
-    font-weight: 700;
-    color: #0071e3;
-    text-decoration: none;
-  }
-  .row {
-    display: flex;
-    gap: 0;
-    margin-top: 12px;
-  }
-  .col {
-    flex: 1;
-  }
-  .col-label {
-    font-size: 11px;
-    color: #999;
-    margin-bottom: 2px;
-  }
-  .col-val {
-    font-size: 20px;
-    font-weight: 700;
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f5f5f5; color: #222; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 32px 16px 60px; }
+  h1 { font-size: 18px; font-weight: 700; margin-bottom: 20px; color: #111; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  th { background: #111; color: #fff; font-size: 12px; font-weight: 600; padding: 12px 14px; text-align: left; letter-spacing: .03em; }
+  td { padding: 13px 14px; font-size: 14px; border-bottom: 1px solid #f0f0f0; vertical-align: middle; }
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: #fafafa; }
+  .id-cell a { color: #111; text-decoration: none; font-weight: 600; }
+  .id-cell a:hover { color: #0066cc; }
+  .id-cell a::before { content: "@"; color: #999; font-weight: 400; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .cpv { color: #555; }
+  .ssp { color: #333; }
+  .price { font-weight: 600; }
+  @media (max-width: 500px) {
+    th, td { padding: 10px 10px; font-size: 13px; }
   }
 </style>
 </head>
 <body>
-<h1>착한구두_동탄</h1>
-
-<div class="item">
-  <a class="id" href="https://www.instagram.com/baebulruh_robins/" target="_blank">baebulruh_robins</a>
-  <div class="row">
-    <div class="col"><div class="col-label">단가</div><div class="col-val">60만</div></div>
-    <div class="col"><div class="col-label">CPV</div><div class="col-val">20.3</div></div>
-    <div class="col"><div class="col-label">저장공유단가</div><div class="col-val">733</div></div>
-  </div>
+<div class="wrap">
+  <h1>착한구두 동탄</h1>
+  <p style="font-size:12px; color:#999; margin-bottom:20px;">패션·쇼핑 큐레이션 채널</p>
+  <table>
+    <thead>
+      <tr>
+        <th>아이디</th>
+        <th class="num">단가</th>
+        <th class="num">CPV</th>
+        <th class="num">저장공유단가</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="id-cell"><a href="https://www.instagram.com/baebulruh_robins/reels/" target="_blank">baebulruh_robins</a></td>
+        <td class="num price">600,000</td>
+        <td class="num cpv">20.3원</td>
+        <td class="num ssp">733원</td>
+      </tr>
+      <tr>
+        <td class="id-cell"><a href="https://www.instagram.com/e.den_0.0/reels/" target="_blank">e.den_0.0</a></td>
+        <td class="num price">400,000</td>
+        <td class="num cpv">12.7원</td>
+        <td class="num ssp">1,163원</td>
+      </tr>
+      <tr>
+        <td class="id-cell"><a href="https://www.instagram.com/review__dimple/reels/" target="_blank">review__dimple</a></td>
+        <td class="num price">400,000</td>
+        <td class="num cpv">11.3원</td>
+        <td class="num ssp">1,227원</td>
+      </tr>
+      <tr>
+        <td class="id-cell"><a href="https://www.instagram.com/_foodmoa_/reels/" target="_blank">_foodmoa_</a></td>
+        <td class="num price">300,000</td>
+        <td class="num cpv">8.3원</td>
+        <td class="num ssp">2,857원</td>
+      </tr>
+      <tr>
+        <td class="id-cell"><a href="https://www.instagram.com/hwaseong.eats/reels/" target="_blank">hwaseong.eats</a></td>
+        <td class="num price">270,000</td>
+        <td class="num cpv">2.5원</td>
+        <td class="num ssp">18,000원</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td style="font-weight:700; padding:13px 14px; font-size:14px;">합계</td>
+        <td class="num price" style="font-weight:700; padding:13px 14px; font-size:14px;">1,970,000</td>
+        <td></td>
+        <td></td>
+      </tr>
+    </tfoot>
+  </table>
 </div>
-
-<div class="item">
-  <a class="id" href="https://www.instagram.com/e.den_0.0/" target="_blank">e.den_0.0</a>
-  <div class="row">
-    <div class="col"><div class="col-label">단가</div><div class="col-val">40만</div></div>
-    <div class="col"><div class="col-label">CPV</div><div class="col-val">12.7</div></div>
-    <div class="col"><div class="col-label">저장공유단가</div><div class="col-val">1,163</div></div>
-  </div>
-</div>
-
-<div class="item">
-  <a class="id" href="https://www.instagram.com/review__dimple/" target="_blank">review__dimple</a>
-  <div class="row">
-    <div class="col"><div class="col-label">단가</div><div class="col-val">40만</div></div>
-    <div class="col"><div class="col-label">CPV</div><div class="col-val">11.3</div></div>
-    <div class="col"><div class="col-label">저장공유단가</div><div class="col-val">1,227</div></div>
-  </div>
-</div>
-
-<div class="item">
-  <a class="id" href="https://www.instagram.com/_foodmoa_/" target="_blank">_foodmoa_</a>
-  <div class="row">
-    <div class="col"><div class="col-label">단가</div><div class="col-val">30만</div></div>
-    <div class="col"><div class="col-label">CPV</div><div class="col-val">8.3</div></div>
-    <div class="col"><div class="col-label">저장공유단가</div><div class="col-val">2,857</div></div>
-  </div>
-</div>
-
-<div class="item">
-  <a class="id" href="https://www.instagram.com/hwaseong.eats/" target="_blank">hwaseong.eats</a>
-  <div class="row">
-    <div class="col"><div class="col-label">단가</div><div class="col-val">27만</div></div>
-    <div class="col"><div class="col-label">CPV</div><div class="col-val">2.5</div></div>
-    <div class="col"><div class="col-label">저장공유단가</div><div class="col-val">18,000</div></div>
-  </div>
-</div>
-
 </body>
 </html>
